@@ -1,0 +1,163 @@
+/* Claude Provenance - Badge & Modal Styles */
+
+.cp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  padding: 4px 10px 4px 8px;
+  background: linear-gradient(135deg, #f0f4ff 0%, #e8ecff 100%);
+  border: 1px solid #c7d2fe;
+  border-radius: 20px;
+  font-size: 11px;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #4338ca;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.15s, box-shadow 0.15s;
+  max-width: 100%;
+}
+
+.cp-badge:hover {
+  background: linear-gradient(135deg, #e0e7ff 0%, #d5dcff 100%);
+  box-shadow: 0 1px 4px rgba(99, 102, 241, 0.25);
+}
+
+.cp-badge-icon {
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.cp-badge-label {
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.cp-badge-time {
+  color: #6366f1;
+  font-size: 10px;
+}
+
+.cp-badge-id {
+  color: #9ca3af;
+  font-size: 9px;
+  font-family: monospace;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 80px;
+}
+
+/* Modal */
+
+#cp-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.cp-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+.cp-modal-box {
+  position: relative;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 28px 32px;
+  width: min(480px, 90vw);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  z-index: 1;
+}
+
+.cp-modal-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #9ca3af;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.1s;
+}
+
+.cp-modal-close:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.cp-modal-title {
+  margin: 0 0 20px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1e1b4b;
+}
+
+.cp-modal-dl {
+  margin: 0 0 20px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 16px;
+}
+
+.cp-modal-dl dt {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding-top: 2px;
+}
+
+.cp-modal-dl dd {
+  margin: 0;
+  font-size: 14px;
+  color: #111827;
+  word-break: break-all;
+}
+
+.cp-mono {
+  font-family: monospace;
+  font-size: 12px !important;
+  background: #f3f4f6;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.cp-preview {
+  font-size: 12px !important;
+  color: #4b5563 !important;
+  line-height: 1.5;
+  max-height: 80px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
+
+.cp-modal-copy {
+  background: #4f46e5;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s;
+  width: 100%;
+}
+
+.cp-modal-copy:hover {
+  background: #4338ca;
+}
